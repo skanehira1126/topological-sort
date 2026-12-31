@@ -1,0 +1,12 @@
+- name: "A"
+  depends: []
+- name: "B"
+  depends: []
+- name: "C"
+  depends: ["A", "B"]
+- name: "D"
+  depends: ["B"]
+- name: "E"
+  depends: ["C", "D"]
+- name: "F"
+  depends: ["E"]
